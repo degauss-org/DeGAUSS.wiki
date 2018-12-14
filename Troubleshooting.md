@@ -23,3 +23,17 @@ A lot of institutions responsible for protecting PHI will “intercept” incomi
 The long fix is to update Docker to utilize the institution's proxy, either through environment variables passed at call time or in the Docker settings.  The short fix is to run the Docker commands while connected to a network not connected to a proxy.  Assuming this is compliant with the institution’s rules on PHI (it usually is), then you can do this by using your institution’s guest network, your own personal network at home, or another “public” wireless network.
 
 Note that this wouldn’t necessarily require any of the PHI to be on the computer when its connected to non-proxied network. A workaround could be to connect to a different network to `docker pull` the image and then `docker run` after switching to the institutional network and adding the data back to the machine. Once an image is pulled, the container can be successfully run without internet access.
+
+## Docker Containers for Windows
+
+### Problem 
+
+Within Windows terminal, trying to pull or run a Docker container results in an error: `docker image operating system "linux" cannot be used on this platform`
+
+### Solution
+
+By default, Docker for Windows is setup to run Windows Containers and is not compatible with Linux Containers. To change this setting, right click on the Docker logo in the toolbar menu and choose `Switch to Linux Containers...`
+
+Other problems exist with the newer version of Docker for Windows, namely that specifying a host path using the `$PWD` environment variable no longer works and host paths need to be specified using the full path name with `/` instead of `\` separating the directories.
+
+
