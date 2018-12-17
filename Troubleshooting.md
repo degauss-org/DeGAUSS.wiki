@@ -36,4 +36,20 @@ By default, Docker for Windows is setup to run Windows Containers and is not com
 
 Other problems exist with the newer version of Docker for Windows, namely that specifying a host path using the `$PWD` environment variable no longer works and host paths need to be specified using the full path name with `/` instead of `\` separating the directories.
 
+## Parallel Computing on Windows
+
+### Problem
+
+When running a DeGAUSS container on Windows it results in an error:
+
+```
+Error in fifo(tempfile(), open = "w+b", blocking = T) :
+  cannot open the connection
+Execution halted
+```
+
+### Solution
+
+This error occurs because some Windows platforms cannot support the R code used for parallel computing.  Although this option is enabled by default and cannot be changed by the user, a workaround is to set the Docker host to use only 1 CPU.  This can be done in the Docker settings panel and will force the container to use only a single thread.
+
 
