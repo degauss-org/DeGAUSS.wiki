@@ -9,11 +9,24 @@ An example input CSV file (called `my_address_file.csv`) might look like:
     002,660 Lincoln Avenue Cincinnati OH 45229
     003,2800 Winslow Avenue Cincinnati OH 45206
 
-Please see the [Address Formatting for Geocoding](https://github.com/cole-brokamp/DeGAUSS/wiki/Address-Formatting-for-Geocoding) page for tips that will optimize geocoding accuracy and precision.
+#### Address String Formatting
+
+If your address components are in different columns, you will need to paste them together into a single string. Below are some tips that will help optimize geocoding accuracy and precision:
+
+- separate the different address components with a space
+- do not include apartment numbers or "second address line" (but its okay if you can't remove them)
+- spelling should be as accurate as possible, but the program does complete "fuzzy matching" so an exact match is not necessary
+- capitalization does not affect results
+- abbreviations may be used (i.e. `St.` instead of `Street` or `OH` instead of `Ohio`)
+- use arabic numerals instead of written numbers (i.e. `13` instead of `thirteen`)
+- do not try to geocode "P.O. box" addresses; these are really not addresses based on a phyiscal location and the geocoder will likely return incorrect matches
+- do not try to geocode addresses without a valid 5 digit zip code; this is used by the geocoder to complete its initial searches and if attempted, it will likely return incorrect matches
+- plus4 zip codes are ignored, but if they must be included make sure to separate them with a dash (i.e. `37209-0000` instead of `372090000`)
+- address strings with out of order items could return NA (i.e. `3333 Burnet Ave Cincinnati 45229 OH`)
 
 #### Geocoding
 
-After opening the Docker Quickstart Terminal (or in a shell on linux), navigate to the directory where the CSV file to be geocoded is located. See [here](http://linuxcommand.org/lc3_lts0020.php) for help on navigating a filesystem using the command line. 
+After opening a shell, navigate to the directory where the CSV file to be geocoded is located. See [here](http://linuxcommand.org/lc3_lts0020.php) for help on navigating a filesystem using the command line. 
 
 For those unfamiliar with the command line, the simplest approach might be to put the file to be geocoded on the desktop and then navigate to your desktop folder after starting the Docker Quickstart Terminal with `cd Desktop`.
 
