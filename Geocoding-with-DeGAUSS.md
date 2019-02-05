@@ -61,6 +61,48 @@ Our output file is written to the same directory and in our example, will be cal
 "660 Lincoln Avenue Cincinnati OH 45229","002","Lincoln Ave","45206",NA,NA,39.13282,-84.494724,0.805,"","660","range"
 ```
 
-This output file will also contain diagnostic information on the precision and method used for geocoding each address.  See the [Interpreting Geocoding Results](https://github.com/cole-brokamp/DeGAUSS/wiki/Interpreting-Geocoding-Results) page for more details on interpreting the output. These geocodes can be used to create maps of subject locations or can be further passed onto other DeGAUSS containers for geomarker assessment.
+This output file contains diagnostic information on the precision and method used for geocoding each address.  
+
+The following fields are included in the geocoded output.
+
+- `address`: address string input to the geocoder
+
+- `lat`: estimated latitude coordinate
+
+- `lon`: estimated longitude coordinate
+
+- `number`:  The building number of the address. When a building number is not included in a range stored in the address database, the nearest known building number will be returned in its place.
+
+- `street`: The name of the street found in the database that matches the address, given in a normalized form. 
+
+- `street1`,`street2`: When an address is parsed as an intersection, the intersecting streets are returned as `street1` and `street2` in place of the `number` and `street` fields.
+
+- `city`: The city matching the given address. In the US, this is typically determined from the matching ZIP code, so, for ZIP codes that cover more than one named place, the results may be different from what you expect, but will still be suitable for postal addressing.
+
+- `state`: The two letter postal abbreviation of the state containing the matching address.
+
+- `zip`: The five digit ZIP code of the matching address.
+
+- `plus4`: The ZIP+4 extension parsed from the address, if any. This extension is not actually used in the geocoding process, but is returned for convenience.
+
+- `fips_county`: The FIPS 6-4 code of the county containing the address.
+
+- `prenum / sufnum`: If the building number has a non-numeric prefix or suffix, it will be returned here.
+
+- `precision`: The qualitative precision of the geocode. The value will be one of `range`, `street`, `intersection`, `zip`, or `city`. See the next section for more details.
+
+- `score`: The percentage of text match between the given address and the geocoded result, expressed as a number between 0 and 1. A higher score indicates a closer match. Note that each score is relative within a precision method (i.e. a `score` of `0.8` with a `precision` of `range` is *not* the same as a `score` of `0.8` with a `precision` of `street`).
+    
+#### Interpreting Results Usable for Further Analysis
+
+We recommend that only addresses that are geocoded with a `precision` of `range` or `street` and a `score` of greater than 0.5 are used used for further analysis. All of the geocoding results, including estimated latitude and longitude coordinates for the more imprecise `precision` methods are included, but should likely not be used as they may be widely inaccurate or imprecise. In order of decreasing accuracy, the following are the possible values for `precision` in the output file:
+
+- `range`: interpolated based on address ranges from street segments
+- `street`: center of the matched street
+- `intersection`: intersection of two streets
+- `zip`: centroid of the matched zip code
+- `city`: centroid of the matched city
+
+These geocodes can be used to create maps of subject locations or can be further passed onto other DeGAUSS containers for [geomarker assessment](https://github.com/cole-brokamp/DeGAUSS/wiki/Geomarker-Assessment-with-DeGAUSS). 
 
 
