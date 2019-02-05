@@ -11,7 +11,7 @@ An example input CSV file (called `my_address_file.csv`) might look like:
     002,660 Lincoln Avenue Cincinnati OH 45229
     003,2800 Winslow Avenue Cincinnati OH 45206
 
-Please see our [geocoding documentation](http://colebrokamp.com/posts/geocoding_tips.html) for more information on the geocoding process, how to interpret the output, and tips for getting the best results.
+Please see the [Address Formatting for Geocoding](https://github.com/cole-brokamp/DeGAUSS/wiki/Address-Formatting-for-Geocoding) page for more information on the geocoding process, how to interpret the output, and tips for getting the best results.
 
 ### Geocoding
 
@@ -48,4 +48,6 @@ Our output file is written to the same directory and in our example, will be cal
 "660 Lincoln Avenue Cincinnati OH 45229","002","Lincoln Ave","45206",NA,NA,39.13282,-84.494724,0.805,"","660","range"
 ```
 
-This output file will also contain diagnostic information on the precision and method used for geocoding each address.  See [here](https://colebrokamp.com/posts/geocoding_tips.html) for more details on interpreting the output. These geocodes can be used to create maps of subject locations or can be further passed onto other DeGAUSS containers for geomarker assessment.
+This output file will also contain diagnostic information on the precision and method used for geocoding each address.  See the [Interpreting Geocoding Results](https://github.com/cole-brokamp/DeGAUSS/wiki/Interpreting-Geocoding-Results) page for more details on interpreting the output. These geocodes can be used to create maps of subject locations or can be further passed onto other DeGAUSS containers for geomarker assessment.
+
+
