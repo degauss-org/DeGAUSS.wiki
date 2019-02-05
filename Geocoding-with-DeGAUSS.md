@@ -1,6 +1,4 @@
-## Gecoding with DeGAUSS
-
-### Input File
+#### Input File
 
 The input file must be a CSV file with a column containing an address string. Other columns may be present and will be returned in the output file, but should be kept to a minimum to reduce file size.
 
@@ -11,9 +9,9 @@ An example input CSV file (called `my_address_file.csv`) might look like:
     002,660 Lincoln Avenue Cincinnati OH 45229
     003,2800 Winslow Avenue Cincinnati OH 45206
 
-Please see the [Address Formatting for Geocoding](https://github.com/cole-brokamp/DeGAUSS/wiki/Address-Formatting-for-Geocoding) page for more information on the geocoding process, how to interpret the output, and tips for getting the best results.
+Please see the [Address Formatting for Geocoding](https://github.com/cole-brokamp/DeGAUSS/wiki/Address-Formatting-for-Geocoding) page for tips that will optimize geocoding accuracy and precision.
 
-### Geocoding
+#### Geocoding
 
 After opening the Docker Quickstart Terminal (or in a shell on linux), navigate to the directory where the CSV file to be geocoded is located. See [here](http://linuxcommand.org/lc3_lts0020.php) for help on navigating a filesystem using the command line. 
 
@@ -38,6 +36,8 @@ To avoid headaches don't use a file with spaces in the filename or address colum
 If run successfully, the shell should show a progress bar while geocoding and the geocoded file will be written to the current working directory named similarly to the input file but with `_geocoded` appended to the file name.
 
 Don't forget that if calling this image for the first time, Docker will have to download the image before starting the geocoding process.  Although it is quite a large download (~ 6 GB), this only has to happen one time.
+
+#### Output File
 
 Our output file is written to the same directory and in our example, will be called `my_address_file_geocoded.csv`:
 
