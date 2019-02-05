@@ -35,11 +35,3 @@ This message shows that your installation appears to be working correctly.
 ```
 
 Notice that after asking Docker to run a container, if it does not find the image locally, it downloads it from an online repository. This is only necessary the first time you run a container from each image.  Once downloaded, Docker will continue to use the same local image to create containers. 
-
-#### Troubleshooting Common Installation Problems
-
-Below are issues that are commonly encountered when working with an institutional or corporate network and are not found in the troubleshooting links above:
-
-- Do not attempt to use Docker for Windows or Docker for Mac when connected to a virtual network (i.e. remoting in to a work machine from home) or when using a proxy.  Docker for Windows and Mac works by communicating with a virtual machine that is run within the host operating system's native hypervisor system and these settings will cause problems.
-- If you are trying to install on Windows and receive the error message `docker computer does not have VT-X/AMD-v enabled, enabling it in BIOS is mandatory` when trying to startup the virtual box / Docker Quickstart Terminal, then you need to boot into your computer's BIOS settings and enable VT-X. If you are unsure how to boot into your BIOS settings try rebooting your computer and hold down F2 while it restarts.  It should look something like [this](https://goo.gl/images/rPbKVd) but will be different depending on the exact make and model of your computer.
-
