@@ -1,14 +1,20 @@
 ## Install Docker
 
-#### Linux
+Docker can be installed on Linux, Microsoft Windows, or MacOS machines.  Docker "Community Engine", or Docker CE, is the free and open source version of Docker that can be used to run DeGAUSS containers. Follow instructions specific to your operating system found on the [Docker CE page on dockerhub](https://hub.docker.com/search/?type=edition&offering=community). Docker can also be installed to cloud platforms, such as AWS or Azure.
 
-If using Linux, install Docker on your machine following the instructions [here](https://www.docker.com/products/overview#/install_the_platform).
+#### MacOS
 
-#### Windows or macOS
+- [detailed installation instructions](https://docs.docker.com/docker-for-mac/install/)
+- [troubleshooting](https://docs.docker.com/docker-for-mac/troubleshoot/)
+- [FAQs](https://docs.docker.com/docker-for-mac/faqs/)
+- [Getting Started](https://docs.docker.com/docker-for-mac/)
 
-If using Windows or macOS, download and install [Docker Toolbox](https://www.docker.com/products/docker-toolbox).
+#### Microsoft Windows
 
-*Note: Docker is natively supported on most linux distributions, but requires Microsoft Windows 10 Professional or Enterprise 64-bit if you are using Windows and Apple macOS Yosemite 10.10.3 or or above if you are using Apple.  All of the DeGAUSS images should run without problems on the native version of Docker and on Docker Toolbox; however, we recommend using Docker Toolbox to minimize issues and potential problems if you are not familiar with the command line or using docker in general.*
+- [detailed installation instructions](https://docs.docker.com/docker-for-windows/install/)
+- [troubleshooting](https://docs.docker.com/docker-for-windows/troubleshoot/)
+- [FAQs](https://docs.docker.com/docker-for-windows/faqs/)
+- [Getting Started](https://docs.docker.com/docker-for-windows/)
 
 #### Troubleshooting Common Installation Problems
 
@@ -19,6 +25,20 @@ If using Windows or macOS, download and install [Docker Toolbox](https://www.doc
 
 To test your installation, open the Docker Quickstart Terminal Application (or a shell if using Linux).  This is usually installed to your Applications or Programs folder and there is also often a shortcut created on the Desktop. 
 
-Run `docker run hello-world` and you should see some output describing what Docker did and that it is working correctly.
+Run `docker run hello-world` and you should see some output describing what Docker did and that it is working correctly:
+
+```
+$ docker run hello-world
+
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+ca4f61b1923c: Pull complete
+Digest: sha256:ca0eeb6fb05351dfc8759c20733c91def84cb8007aa89a5bf606bc8b315b9fc7
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+...
+```
 
 Notice that after asking Docker to run a container, if it does not find the image locally, it downloads it from an online repository. This is only necessary the first time you run a container from each image.  Once downloaded, Docker will continue to use the same local image to create containers. 
