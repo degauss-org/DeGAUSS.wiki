@@ -18,9 +18,7 @@ Docker can be installed on Linux, Microsoft Windows, or MacOS machines.  Docker 
 
 #### Testing the Installation
 
-To test your installation, open the Docker Quickstart Terminal Application (or a shell if using Linux).  This is usually installed to your Applications or Programs folder and there is also often a shortcut created on the Desktop. 
-
-Run `docker run hello-world` and you should see some output describing what Docker did and that it is working correctly:
+To test your installation, open a shell (e.g. "Terminal" on macOS or "cmd" on Microsoft Windows) and run `docker run hello-world`. You should see some output describing what Docker did and that it is working correctly:
 
 ```
 $ docker run hello-world
