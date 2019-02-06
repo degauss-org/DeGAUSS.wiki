@@ -2,7 +2,7 @@ DeGAUSS is a decentralized method for geocoding and deriving community and indiv
 
 - [A background on geocoding, geomarkers, and private health information](https://github.com/cole-brokamp/DeGAUSS/wiki/Background)
 - [Installing Docker](https://github.com/cole-brokamp/DeGAUSS/wiki/Installing-Docker)
-- [Reproducibility and Versioning](https://github.com/cole-brokamp/DeGAUSS/wiki/Versioning)
+- [Reproducibility and Versioning](https://github.com/cole-brokamp/DeGAUSS/wiki/Reproducibility-and-Versioning)
 - [Geocoding with DeGAUSS](https://github.com/cole-brokamp/DeGAUSS/wiki/Geocoding-with-DeGAUSS)
 - [Geomarker Assessment with DeGAUSS](https://github.com/cole-brokamp/DeGAUSS/wiki/Geomarker-Assessment-with-DeGAUSS)
 - [Troubleshooting](https://github.com/cole-brokamp/DeGAUSS/wiki/Troubleshooting)
