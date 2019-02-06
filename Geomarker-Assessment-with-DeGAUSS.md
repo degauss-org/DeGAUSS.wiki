@@ -1,17 +1,17 @@
 ## Geomarker Assessment with DeGAUSS
 
-The geomarker assessment images will only work with the output of the geocoding docker image (or a CSV file with columns named `lat` and `lon`).  In a similar fashion as above, navigate to the directory where the geocoded CSV file is located. If you are running geomarker assessment right after geocoding and using the same Quickstart Terminal, the files will be in the same location, so no further navigation is necessary.
+The geomarker assessment images will only work with the output of the geocoding docker image (or a CSV file with columns named `lat` and `lon`).  In a similar fashion as [before](https://github.com/cole-brokamp/DeGAUSS/wiki/Geocoding-with-DeGAUSS), navigate to the directory where the geocoded CSV file is located. If you are running geomarker assessment right after geocoding and using the same shell, the files will be in the same location, so no further navigation is necessary.
 
 Run:
 
 ```
-docker run --rm=TRUE -v "$PWD":/tmp degauss/<name-of-image> <name-of-geocoded-file>
+docker run --rm -v "$PWD":/tmp degauss/<name-of-image> <name-of-geocoded-file>
 ```
 
 Continuing with our usage example, if we wanted to calculate the median household income of each of the subjects' census tracts, we would use:
 
 ```
-docker run --rm=TRUE -v "$PWD":/tmp degauss/acs_income my_address_file_geocoded.csv
+docker run --rm -v "$PWD":/tmp degauss/acs_income my_address_file_geocoded.csv
 ```
 
 Docker will emit some messages as it progresses through the calculations and will again write the file to the working directory with a descriptive name appended (in this case the median household income from the 2015 American Community Survey based on the census tract of each location).
