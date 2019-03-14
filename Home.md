@@ -5,5 +5,6 @@ DeGAUSS is a decentralized method for geocoding and deriving community and indiv
 - [Reproducibility and Versioning](https://github.com/cole-brokamp/DeGAUSS/wiki/Reproducibility-and-Versioning)
 - [Geocoding with DeGAUSS](https://github.com/cole-brokamp/DeGAUSS/wiki/Geocoding-with-DeGAUSS)
 - [Geomarker Assessment with DeGAUSS](https://github.com/cole-brokamp/DeGAUSS/wiki/Geomarker-Assessment-with-DeGAUSS)
+- [Microsoft Windows Problems and Workarounds](https://github.com/cole-brokamp/DeGAUSS/wiki/Microsoft-Windows-Problems-and-Workarounds)
 - [Troubleshooting](https://github.com/cole-brokamp/DeGAUSS/wiki/Troubleshooting)
 - [Memoisation](https://github.com/cole-brokamp/DeGAUSS/wiki/Memoisation)
