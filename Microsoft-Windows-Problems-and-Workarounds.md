@@ -46,5 +46,17 @@ Execution halted
 
 This error occurs because some Windows platforms cannot support the R code used for parallel computing.  Although this option is enabled by default and cannot be changed by the user, a workaround is to set the Docker host to use only 1 CPU.  This can be done in the Docker settings panel and will force the container to use only a single thread.
 
+## No Windows 10
+
+### Problem
+
+The only computers available to use DeGAUSS are Windows machines that do not have Windows 10 on them.  Docker CE only supports Windows machines with Windows 10 or greater.
+
+### Solution
+
+Install Docker Toolbox, which is a legacy supported solution to using Docker on systems that don't support Hyper-V: https://docs.docker.com/toolbox/toolbox_install_windows/
+
+After installation, double-click the Docker Quickstart icon on the Desktop to launch a pre-configured Docker toolbox terminal and proceed as usual.
+
 
 
