@@ -32,8 +32,6 @@ Within Windows terminal, trying to pull or run a Docker container results in an 
 
 By default, Docker for Windows is setup to run Windows Containers and is not compatible with Linux Containers. To change this setting, right click on the Docker logo in the toolbar menu and choose `Switch to Linux Containers...`
 
-Other problems exist with the newer version of Docker for Windows, namely that specifying a host path using the `$PWD` environment variable no longer works and host paths need to be specified using the full path name with `/` instead of `\` separating the directories.
-
 ## Parallel Computing on Windows
 
 ### Problem
